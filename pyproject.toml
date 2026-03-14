@@ -1,0 +1,3 @@
+[tool.fastapi]
+title = "FastAPI Example"
+entry_point = "app.main:app"
